@@ -3,7 +3,7 @@ name = "minimal-sqlite-example"
 version = "0.0.0"
 requires-python = ">=3.10"
 dependencies = [
-    "django>=4.2",
+    "django>=5.2.20",
     "pytest>=8",
     "pytest-django>=4.9",
     "rustest>=0.18,<1.0",
